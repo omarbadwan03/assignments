@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الاستفسار | معهد coderz</title>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">الرئيسية</a> |
+    <a href="schedule.html">المواعيد</a> |
+    <a href="enquiry.html">الاستفسار</a>
+  </nav>
+
+  <h1>استفسر عن كورس</h1>
+
+  <form>
+    <p>
+      <label for="full-name">الاسم الكامل</label>
+      <input type="text" id="full-name" name="full-name" placeholder="مثال: أحمد محمد" autocomplete="name">
+    </p>
+    <p>
+      <label for="email">البريد الإلكتروني</label>
+      <input type="email" id="email" name="email" autocomplete="email">
+    </p>
+    <p>
+      <label for="phone">رقم الهاتف</label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel">
+    </p>
+    <p>
+      <label for="course">الكورس</label>
+      <select id="course" name="course">
+        <option value="">اختر كورسًا</option>
+        <option value="content">HTML Content</option>
+        <option value="forms">HTML Forms</option>
+      </select>
+    </p>
+    <p>
+      <label for="seats">عدد المقاعد</label>
+      <input type="number" id="seats" name="seats" value="1" min="1">
+    </p>
+    <p>
+      <label for="preferred-date">التاريخ المفضّل</label>
+      <input type="date" id="preferred-date" name="preferred-date">
+    </p>
+    <p>
+      <label for="message">رسالة الاستفسار</label><br>
+      <textarea id="message" name="message" rows="5" cols="40"></textarea>
+    </p>
+    <button type="submit">إرسال الاستفسار</button>
+  </form>
+   <p><a href="mailto:registration@example.com">راسل قسم التسجيل</a></p>
+</body>
+</html>
