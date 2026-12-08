@@ -1,0 +1,28 @@
+:root {
+  --brand: #1d4ed8;
+}
+
+h1,
+.course-card h2 {
+  color: var(--brand);
+}
+
+.course-card {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.status {
+  padding: 4px 8px;
+}
+
+.course-card[data-status="open"] .status {
+  background-color: #dcfce7;
+}
+
+.course-card[data-status="full"] .status {
+  background-color: #d1d5db;
+}
