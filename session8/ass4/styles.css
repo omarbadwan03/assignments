@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 13px;
+  background-color: #F8FAFC;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+main {
+  max-width: 742px;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: #0F172A;
+  line-height: 1.5;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 21px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+p {
+  margin: 4px 0 10px;
+  color: #64748B;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.column {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 17px;
+  min-width: 0;
+  padding: 13px 8px 17px;
+  background-color: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5px;
+}
+
+.count {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-weight: bold;
+  line-height: 32px;
+  text-align: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 11px 10px;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  overflow-wrap: break-word;
+}
+
+.tag {
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.card .tag {
+  align-self: flex-start;
+}
+
+.todo .count,
+.todo .tag {
+  background-color: #DBEAFE;
+  color: #1D4ED8;
+}
+
+.progress .count,
+.progress .tag {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.done .count,
+.done .tag {
+  background-color: #DCFCE7;
+  color: #166534;
+}
