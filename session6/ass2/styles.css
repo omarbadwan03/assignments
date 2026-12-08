@@ -1,0 +1,11 @@
+#course-title { color: purple; }
+.title        { color: green; }
+h1            { color: navy; }
+
+.course-card  { color: #374151; }
+
+.course-card > p { color: teal; }
+
+a:hover { color: #b91c1c; }
+
+a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
